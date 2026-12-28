@@ -21,6 +21,8 @@ jobs:
       contents: read
     with:
       skip-playwright: true
+      # No default-branch run saves a macOS or Windows pnpm store cache for these jobs.
+      save-cache-on-every-branch: true
 
   # Renovate PRs: writes a patch changeset when the leak checks pass, or fails until a
   # person commits one. Passes on every other PR and on merge_group.
